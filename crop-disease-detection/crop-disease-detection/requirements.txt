@@ -1,0 +1,7 @@
+tensorflow>=2.13,<2.17
+opencv-python>=4.8
+numpy>=1.24
+scikit-learn>=1.3
+matplotlib>=3.7
+keras-tuner>=1.4
+streamlit>=1.30
